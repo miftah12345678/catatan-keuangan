@@ -1,4 +1,4 @@
-<img width="1340" height="681" alt="image" src="https://github.com/user-attachments/assets/83f15a2f-919a-4659-bd9a-e9d951510cd4" /># catatan-keuangan
+# catatan-keuangan
 ## Catatan Keuangan v2.5.0
 
 ### Yang Baru
