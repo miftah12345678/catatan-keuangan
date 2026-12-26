@@ -55,7 +55,7 @@ Pada Android 13, 14, 15, dan HyperOS/MIUI, sistem membatasi tombol **Izinkan aks
 4. Kembali ke aplikasi **Catatan Keuangan → Deteksi notifikasi → Pengaturan akses**.
 5. Nyalakan **Izinkan akses notifikasi** hingga berwarna biru.
 
-> Jika kamu mengunggah folder `docs/panduan-akses-notifikasi/` ke repositori ini, panduan foto & video lengkapnya dapat diakses di [docs/panduan-akses-notifikasi/PANDUAN_AKSES_NOTIFIKASI.md](docs/panduan-akses-notifikasi/PANDUAN_AKSES_NOTIFIKASI.md).
+> Panduan foto & video lengkapnya dapat diakses di [docs/panduan-akses-notifikasi/PANDUAN_AKSES_NOTIFIKASI.md](docs/panduan-akses-notifikasi/PANDUAN_AKSES_NOTIFIKASI.md).
 
 ---
 
