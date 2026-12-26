@@ -18,8 +18,8 @@ Tersedia **2 edisi** agar kamu bisa memilih sesuai kebutuhan perangkat:
 
 | Edisi | Nama Berkas | Cocok Untuk |
 | :--- | :--- | :--- |
-| **Edisi Lengkap (`full`)** | `catatan-keuangan-v2.6-full-arm64-v8a-release.apk` | Pengguna yang ingin fitur lengkap termasuk **Deteksi Notifikasi 119 bank/e-wallet** dan **Auto-Update in-app**. |
-| **Edisi Ringan (`clean`)** | `catatan-keuangan-v2.6-clean-arm64-v8a-release.apk` | Pengguna yang tidak memakai baca notifikasi dan menginginkan APK tanpa izin sensitif agar lebih ramah pemindaian Google Play Protect. |
+| **Edisi Lengkap (`full`)** | `catatan-keuangan-v2.7-full-arm64-v8a-release.apk` | Pengguna yang ingin fitur lengkap termasuk **Deteksi Notifikasi 119 bank/e-wallet** dan **Auto-Update in-app**. |
+| **Edisi Ringan (`clean`)** | `catatan-keuangan-v2.7-clean-arm64-v8a-release.apk` | Pengguna yang tidak memakai baca notifikasi dan menginginkan APK tanpa izin sensitif agar lebih ramah pemindaian Google Play Protect. |
 
 > **Pilih `arm64-v8a`** untuk hampir semua HP Android modern (2018 ke atas). Gunakan varian **`armeabi-v7a`** hanya untuk HP Android 32-bit lama.
 
@@ -30,11 +30,11 @@ Tersedia **2 edisi** agar kamu bisa memilih sesuai kebutuhan perangkat:
 - **Dompet & Kartu Multi-Sumber:** Kelola Tunai, Bank, E-Wallet, Kartu Kredit (dengan pelacakan limit & tanggal cetak tagihan), dan Kartu e-Money dalam tampilan tumpukan kartu bergaya dompet fisik dengan dukungan 100+ bank dan layanan Indonesia.
 - **Catat Transaksi Super Cepat:** Input manual dengan kalkulator mini, **Quick Chat 1 baris** (mis. *"kopi 25rb gopay"*), dan pintasan transaksi favorit 1 ketukan.
 - **Pindai Struk & Bagikan Screenshot Transfer (Offline):** Foto struk belanja atau tekan **Bagikan (Share)** dari screenshot bukti transfer BCA, Livin', DANA, GoPay, atau QRIS langsung ke Catatan Keuangan — teks dibaca lokal di HP tanpa unggah gambar ke cloud.
-- **Pindai Kartu e-Money via NFC:** Cek dan sinkronkan saldo kartu **Mandiri e-Money, BCA Flazz, BNI TapCash, BRI BRIZZI, dan JakCard** dengan pengaman anti-dobel.
+- **Pindai Kartu NFC Universal Indonesia:** Cek & sinkronkan saldo + riwayat **KAI Commuter KMT (FeliCa), Mandiri e-Money, BCA Flazz, BNI TapCash, BRI BRIZZI, JakCard/JakLingko, MRT/FeliCa Transit**, serta deteksi **EMV Contactless (Visa/Mastercard/GPN/JCB)** & ikat **UID** semua kartu NFC dengan pengaman anti-dobel.
 - **Deteksi Notifikasi 119 Bank & E-Wallet *(Edisi Lengkap)*:** Memisahkan aplikasi yang terpasang di HP-mu dan mengubah notifikasi transaksi menjadi draf yang tetap menunggu persetujuanmu sebelum tersimpan.
 - **Anggaran, Pos Target, Tagihan & Utang/Piutang:** Batas anggaran per kategori dengan siklus tanggal gajian, kalender tagihan rutin + pengingat lokal, pos target tabungan, serta pencatatan utang/piutang dengan dukungan cicilan.
-- **Streak Harian & Kartu Pamer:** Jaga kebiasaan mencatat harian (termasuk *Hari Tanpa Jajan* dan 3 nyawa pelindung per bulan) serta bagikan kartu ringkasan tanpa menampilkan angka saldo.
-- **Kunci Privasi & Cadangan Lokal:** Kunci aplikasi dengan Biometrik (sidik jari/wajah) atau PIN 6 digit, sembunyikan pratinjau di *Recent Apps*, serta ekspor/pulihkan cadangan JSON & CSV kapan saja.
+- **Streak Harian & Kartu Pamer:** Jaga kebiasaan mencatat harian (termasuk *Hari Tanpa Pengeluaran* untuk menjaga rantai tetap utuh & 3 nyawa pelindung per bulan) serta bagikan kartu ringkasan tanpa menampilkan angka saldo.
+- **Kunci Privasi & Cadangan Lokal:** Kunci aplikasi dengan Biometrik (sidik jari/wajah) atau PIN 6 digit, opsi pelindung layar *Recent Apps* (default mati agar tetap mudah mengambil screenshot), serta ekspor/pulihkan cadangan JSON & CSV kapan saja.
 
 ---
 
@@ -68,6 +68,30 @@ Pada Android 13, 14, 15, dan HyperOS/MIUI, sistem membatasi tombol **Izinkan aks
   - **Signer DN:** `CN=Veyra Catatan Keuangan, OU=Mobile, O=Veyra, L=Jakarta, ST=DKI Jakarta, C=ID`
   - **Certificate SHA-256:** `5e6c3bad56d72a58a5e9a0327482380c314dcc9913d8ec84cc19320b9a601798`
 - **Kebijakan Privasi:** Lihat dokumen lengkap di [PRIVACY_POLICY.md](PRIVACY_POLICY.md) *(salin dari `docs/play-protect/PRIVACY_POLICY.md`)*.
+
+---
+
+## Dukung Pengembangan (Sukarela)
+
+Catatan Keuangan dibuat **100% gratis, offline, tanpa iklan, dan tanpa fitur berbayar**. Jika aplikasi ini membantumu mengelola keuangan sehari-hari, kamu bisa mendukung pengembangan & pemeliharaan jangka panjang lewat:
+
+### QRIS — Ham Store (`NMID: ID1024341229770`)
+<p align="left">
+  <img src="docs/donasi/qris_ham_store.jpg" alt="QRIS Ham Store — Dukung Catatan Keuangan" width="260" />
+</p>
+
+### E-Wallet & Transfer Bank *(a/n Ibham W)*
+
+| Metode | Tujuan | Nomor | Atas Nama |
+| :--- | :--- | :--- | :--- |
+| E-Wallet | **DANA** | `082117696469` | Ibham W |
+| E-Wallet | **OVO** | `082117696469` | Ibham W |
+| E-Wallet | **GoPay** | `085781549773` | Ibham W |
+| Bank | **Bank Jago** | `102354760774` | Ibham W |
+| Bank | **SeaBank** | `901239129378` | Ibham W |
+| Bank | **blu by BCA** | `007645431652` | Ibham W |
+
+> Seluruh fitur aplikasi tetap 100% gratis tanpa syarat apa pun. Terima kasih banyak atas dukungannya!
 
 ---
 
