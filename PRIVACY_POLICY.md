@@ -19,4 +19,7 @@ Akses internet hanya digunakan untuk satu fungsi opsional: memeriksa ketersediaa
 Pengguna memegang kendali penuh atas datanya melalui fitur **Simpan cadangan (JSON)**, **Ekspor CSV**, dan **Reset semua data** di menu Pengaturan. Menghapus aplikasi akan menghapus seluruh basis data lokal secara permanen.
 
 ## 5. Kontak
-Untuk pertanyaan privasi atau pelaporan masalah keamanan, hubungi pengembang melalui repositori rilis resmi: https://github.com/miftah12345678/catatan-keuangan/issues.
+Untuk pertanyaan privasi, dukungan pengguna, atau pelaporan masalah keamanan, hubungi pengembang melalui:
+- **WhatsApp:** [0821-1769-6469](https://wa.me/6282117696469)
+- **Instagram:** [@ughbmm](https://instagram.com/ughbmm)
+- **Repositori Rilis Resmi:** https://github.com/miftah12345678/catatan-keuangan/issues
