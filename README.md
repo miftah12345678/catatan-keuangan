@@ -1,26 +1,79 @@
-# catatan-keuangan
-## Catatan Keuangan v2.5.0
+# Catatan Keuangan (Veyra)
 
-### Yang Baru
-- **Kalender Multi-Tahun (1990–2050) & Siklus Gajian:** Kalender custom sinkron otomatis dengan tanggal HP, pengaturan tanggal mulai siklus bulanan (`1–31`), dan filter Riwayat (`Semua waktu`, `Bulanan`, `Tahunan`, `Rentang`).
-- **Wallet 2.0:** Kartu depan lebih lega (`148dp`), pil kaca gelap di belakang nominal kartu belakang, 5 tekstur bahan kartu, pengelompokan otomatis **Kartu e-Money**, opsi **Sertakan di Total Saldo**, dan tombol cepat **Transfer antar-dompet**.
-- **Streak Harian & 4 Tema Kartu Pamer:** Streak harian dengan fitur **Hari tanpa jajan**, 3 nyawa pelindung per bulan, dan 4 tema kartu siap bagikan (`Struk`, `Editorial`, `Monolith`, `Kalender`) tanpa menampilkan nominal saldo.
-- **CRUD Lengkap & Alat Baru:**
-  - **Form Catat:** Quick Chat 1-baris offline, Auto-Favorit 1-ketuk, Mini Kalkulator (`+ − × ÷ =`), tambah kategori inline, tukar arah transfer, dan duplikat transaksi.
-  - **Anggaran & Target:** Edit/hapus anggaran + Undo, grafik **Tren Arus Kas 6/12 bulan**, dan **Pos Target Keuangan**.
-  - **Tagihan:** Tampilan **Kalender Tagihan** visual, jeda/aktifkan, dan **Urungkan bayar** langsung dari notifikasi pil.
-  - **Dompet & Kategori:** Sesuaikan saldo sekarang, pindahkan lalu hapus aman, dan 24 pilihan ikon kategori.
-- **Deteksi Notifikasi 119 Aplikasi:** Mencakup bank, e-wallet, syariah (termasuk BYOND by BSI), BPD, dan PayLater dengan pemisahan **Terpasang di perangkat ini** + tombol 1-ketuk **Aktifkan semua**.
-- **Auto-Update In-App:** Pembaruan langsung dari aplikasi (HTTPS-only) dengan verifikasi SHA-256 otomatis dan tanda tangan rilis permanen.
+Aplikasi pencatat keuangan pribadi untuk Android yang **100% offline, tanpa akun, dan tanpa iklan**. Semua catatan pemasukan, pengeluaran, dompet, anggaran, tagihan, utang/piutang, hingga hasil pindai struk disimpan dan diproses langsung di perangkatmu.
 
-### Cara Upgrade dari v2.4.0 (Hanya 1 Kali)
-Mulai `v2.5.0`, aplikasi memakai tanda tangan rilis permanen agar pembaruan ke depan bisa langsung menimpa otomatis tanpa hapus aplikasi:
-1. Di `v2.4.0`, buka **Pengaturan → Simpan cadangan JSON**.
-2. Uninstall `v2.4.0`, lalu pasang APK `v2.5.0`.
-3. Buka `v2.5.0`, lalu pilih **Pengaturan → Pulihkan cadangan JSON**.
+> Repositori ini adalah **saluran distribusi rilis resmi (APK), pembaruan otomatis, panduan pengguna, dan kebijakan privasi** untuk Catatan Keuangan.
 
-### Berkas & SHA-256
-- `catatan-keuangan-v2.5-arm64-v8a-release.apk` (HP Android modern 64-bit, disarankan)
-  `a30c0c482195ef90c3cf5a19b211aa95c3475408d80b7b19e603a2971fc6b0d9`
-- `catatan-keuangan-v2.5-armeabi-v7a-release.apk` (HP Android 32-bit)
-  `f51c942a1c83b6b7735db4b503ec4834af5534749971a240ba713f914053aafe`
+[![Rilis Terbaru](https://img.shields.io/github/v/release/miftah12345678/catatan-keuangan?label=Rilis%20Terbaru&color=10B981)](https://github.com/miftah12345678/catatan-keuangan/releases/latest)
+[![Platform](https://img.shields.io/badge/Platform-Android%207%2B-3DDC84)](#unduh-apk-resmi)
+[![Privasi](https://img.shields.io/badge/Data-100%25%20Lokal%20di%20Perangkat-0F766E)](#privasi--keamanan)
+
+---
+
+## Unduh APK Resmi
+
+Ambil berkas terbaru langsung dari halaman **[GitHub Releases](https://github.com/miftah12345678/catatan-keuangan/releases/latest)**.
+
+Tersedia **2 edisi** agar kamu bisa memilih sesuai kebutuhan perangkat:
+
+| Edisi | Nama Berkas | Cocok Untuk |
+| :--- | :--- | :--- |
+| **Edisi Lengkap (`full`)** | `catatan-keuangan-v2.6-full-arm64-v8a-release.apk` | Pengguna yang ingin fitur lengkap termasuk **Deteksi Notifikasi 119 bank/e-wallet** dan **Auto-Update in-app**. |
+| **Edisi Ringan (`clean`)** | `catatan-keuangan-v2.6-clean-arm64-v8a-release.apk` | Pengguna yang tidak memakai baca notifikasi dan menginginkan APK tanpa izin sensitif agar lebih ramah pemindaian Google Play Protect. |
+
+> **Pilih `arm64-v8a`** untuk hampir semua HP Android modern (2018 ke atas). Gunakan varian **`armeabi-v7a`** hanya untuk HP Android 32-bit lama.
+
+---
+
+## Fitur Utama
+
+- **Dompet & Kartu Multi-Sumber:** Kelola Tunai, Bank, E-Wallet, Kartu Kredit (dengan pelacakan limit & tanggal cetak tagihan), dan Kartu e-Money dalam tampilan tumpukan kartu bergaya dompet fisik dengan dukungan 100+ bank dan layanan Indonesia.
+- **Catat Transaksi Super Cepat:** Input manual dengan kalkulator mini, **Quick Chat 1 baris** (mis. *"kopi 25rb gopay"*), dan pintasan transaksi favorit 1 ketukan.
+- **Pindai Struk & Bagikan Screenshot Transfer (Offline):** Foto struk belanja atau tekan **Bagikan (Share)** dari screenshot bukti transfer BCA, Livin', DANA, GoPay, atau QRIS langsung ke Catatan Keuangan — teks dibaca lokal di HP tanpa unggah gambar ke cloud.
+- **Pindai Kartu e-Money via NFC:** Cek dan sinkronkan saldo kartu **Mandiri e-Money, BCA Flazz, BNI TapCash, BRI BRIZZI, dan JakCard** dengan pengaman anti-dobel.
+- **Deteksi Notifikasi 119 Bank & E-Wallet *(Edisi Lengkap)*:** Memisahkan aplikasi yang terpasang di HP-mu dan mengubah notifikasi transaksi menjadi draf yang tetap menunggu persetujuanmu sebelum tersimpan.
+- **Anggaran, Pos Target, Tagihan & Utang/Piutang:** Batas anggaran per kategori dengan siklus tanggal gajian, kalender tagihan rutin + pengingat lokal, pos target tabungan, serta pencatatan utang/piutang dengan dukungan cicilan.
+- **Streak Harian & Kartu Pamer:** Jaga kebiasaan mencatat harian (termasuk *Hari Tanpa Jajan* dan 3 nyawa pelindung per bulan) serta bagikan kartu ringkasan tanpa menampilkan angka saldo.
+- **Kunci Privasi & Cadangan Lokal:** Kunci aplikasi dengan Biometrik (sidik jari/wajah) atau PIN 6 digit, sembunyikan pratinjau di *Recent Apps*, serta ekspor/pulihkan cadangan JSON & CSV kapan saja.
+
+---
+
+## Cara Pemasangan & Mengatasi Batasan Android
+
+### 1. Memasang APK
+1. Unduh berkas APK dari [Releases terbaru](https://github.com/miftah12345678/catatan-keuangan/releases/latest).
+2. Buka berkas APK di pengelola berkas Android, izinkan *Pasang aplikasi tidak dikenal* untuk browser/file manager jika diminta, lalu ketuk **Pasang**.
+3. Jika sebelumnya sudah memasang versi lama dari repositori ini, cukup pasang APK baru menimpa versi lama — **jangan hapus aplikasi lama** agar data lokalmu tetap aman.
+
+### 2. Mengaktifkan Akses Notifikasi Jika Dibatasi Android *(Edisi Lengkap)*
+Pada Android 13, 14, 15, dan HyperOS/MIUI, sistem membatasi tombol **Izinkan akses notifikasi** untuk aplikasi yang dipasang di luar Play Store. Cara membukanya:
+
+1. Tahan ikon **Catatan Keuangan** di layar beranda → pilih **Info apl**.
+2. Gulir ke bawah (*Setelan lanjutan*) → nyalakan **Izinkan setelan yang dibatasi**.
+   - *Catatan Samsung / Pixel / OPPO / Realme / Vivo:* ketuk ikon **titik tiga (`⋮`)** di pojok kanan atas halaman *Info apl* → pilih **Izinkan setelan yang dibatasi**.
+3. Masih di halaman **Info apl**, masuk ke menu **Notifikasi** → nyalakan **Tampilkan notifikasi**.
+4. Kembali ke aplikasi **Catatan Keuangan → Deteksi notifikasi → Pengaturan akses**.
+5. Nyalakan **Izinkan akses notifikasi** hingga berwarna biru.
+
+> Panduan bergambar & video lengkap: [docs/panduan-akses-notifikasi/PANDUAN_AKSES_NOTIFIKASI.md](docs/panduan-akses-notifikasi/PANDUAN_AKSES_NOTIFIKASI.md)
+
+---
+
+## Privasi & Keamanan
+
+- **Tanpa server & tanpa akun:** Seluruh database keuangan tersimpan lokal di penyimpanan internal perangkatmu.
+- **Koneksi internet terbatas:** Aplikasi hanya memakai HTTPS saat kamu memeriksa atau mengunduh pembaruan dari repositori GitHub resmi ini (tidak ada analitik, iklan, atau pelacakan pihak ketiga).
+- **Verifikasi keaslian APK:** Setiap rilis menyertakan checksum **SHA-256** dan ditandatangani dengan sertifikat rilis permanen yang sama:
+  - **Package ID:** `id.catatankeuangan.catatan_keuangan`
+  - **Signer DN:** `CN=Veyra Catatan Keuangan, OU=Mobile, O=Veyra, L=Jakarta, ST=DKI Jakarta, C=ID`
+  - **Certificate SHA-256:** `5e6c3bad56d72a58a5e9a0327482380c314dcc9913d8ec84cc19320b9a601798`
+- **Kebijakan Privasi:** Lihat dokumen lengkap di [PRIVACY_POLICY.md](PRIVACY_POLICY.md).
+
+---
+
+## Lapor Bug & Masukan
+
+Menemukan kendala pada perangkat tertentu? Silakan buka [Issues](https://github.com/miftah12345678/catatan-keuangan/issues) dengan menyertakan:
+- Versi & edisi aplikasi (`Lengkap` atau `Ringan`)
+- Merek HP & versi Android / HyperOS / One UI
+- Langkah singkat untuk mereproduksi kendala (tanpa menyertakan data saldo atau informasi pribadi)
