@@ -1,7 +1,7 @@
 # Kebijakan Privasi — Catatan Keuangan by Veyra
 
 **Berlaku sejak:** 26 Desember 2026  
-**ID Aplikasi:** `id.catatankeuangan.catatan_keuangan`
+**ID Aplikasi:** `id.veyra.catatan_keuangan`
 
 ## 1. Prinsip Utama (100% Lokal di Perangkat)
 **Catatan Keuangan** dirancang sebagai aplikasi pencatat keuangan pribadi *offline-first*. Seluruh transaksi, saldo dompet, anggaran, tagihan, target, catatan utang/piutang, serta preferensi aplikasi disimpan **hanya di penyimpanan privat perangkat Anda** (SQLite lokal). Kami tidak memiliki server pengguna, tidak mewajibkan pembuatan akun, tidak menampilkan iklan, dan tidak memasang SDK pelacak/analitik pihak ketiga.
